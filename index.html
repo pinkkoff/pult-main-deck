@@ -735,7 +735,7 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
   border: 1px solid rgba(208,219,248,.24); box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
 }
 #support .cl-k {
-  font-size: 32px; letter-spacing: 0; text-align: left; text-transform: none; color: var(--ink);
+  font-size: 32px; letter-spacing: 0; text-align: left; text-transform: none; color: var(--acc);
 }
 #support .cl-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 10px 24px; }
 #support .cl-logos > span { height: 80px; }
@@ -758,6 +758,87 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
   #what .sch-l path, #arch .sch-l path { animation: none; }
 }
 
+
+.pult-demo-layout {
+  display: grid; grid-template-columns: minmax(0, 488px) minmax(0, 1fr);
+  align-items: center; gap: 64px; flex: 1; min-height: 0; padding-bottom: 20px;
+}
+.pult-demo-copy .h2 { font-size: 61px; max-width: none; text-wrap: initial; line-height: 1.06; }
+.pult-demo-copy .lead { font-size: 24px; margin-top: 23px; }
+.pult-demo-points { margin-top: 36px; border-top: 1px solid var(--line); }
+.pult-demo-points li {
+  position: relative; padding: 17px 0 17px 31px; border-bottom: 1px solid var(--line);
+  font-size: 22px; line-height: 1.36; color: #e1e4ee;
+}
+.pult-demo-points li::before {
+  content: ""; position: absolute; top: 24px; left: 0; width: 12px; height: 12px;
+  background: var(--acc); clip-path: var(--oct);
+}
+.pult-demo .tablet { margin: 0; min-width: 0; }
+.pult-demo-screen {
+  --ui-surface: #161e30; --ui-line: #303a50; --ui-copy: #e9edf7; --ui-dim: #b6c0d3;
+  --ui-good: #70dfa8; --ui-warn: #ffcb76; --ui-hot: #ff8e93; --ui-info: #9ebcf9;
+  display: flex; flex-direction: column; min-width: 0; height: 665px; overflow: hidden;
+  border: 1px solid #343e56; border-radius: 17px; background: #101625;
+  color: var(--ui-copy); font-size: 16px; line-height: 1.3;
+}
+.pult-demo-bar {
+  display: flex; align-items: center; gap: 16px; padding: 14px 22px;
+  background: #1b2437; border-bottom: 1px solid var(--ui-line);
+}
+.pult-demo-bar img { width: 100px; height: auto; }
+.pult-demo-bar .demo-path { padding-left: 16px; border-left: 1px solid #4a5570; color: var(--ui-dim); }
+.pult-demo-bar .demo-label { margin-left: auto; color: var(--ui-dim); font-size: 14px; }
+.pult-demo-body { display: flex; flex: 1; min-height: 0; flex-direction: column; gap: 15px; padding: 20px 22px; }
+.pult-demo-body h3 { font-size: 27px; line-height: 1.15; text-align: left; }
+.pult-demo-panel { min-width: 0; background: var(--ui-surface); border: 1px solid var(--ui-line); border-radius: 9px; }
+.pult-demo-panel h4, .pult-demo-panel caption { margin: 0; padding: 11px 15px; font-size: 17px; font-weight: 700; text-align: left; }
+.pult-demo-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.pult-demo-metrics { display: grid; grid-template-columns: repeat(var(--columns, 4), minmax(0, 1fr)); margin: 0; padding: 0 10px 12px; }
+.pult-demo-metrics > div { display: flex; flex-direction: column-reverse; gap: 3px; padding: 4px 11px; }
+.pult-demo-metrics > div + div { border-left: 1px solid var(--ui-line); }
+.pult-demo-metrics dt { font-size: 13px; color: var(--ui-dim); }
+.pult-demo-metrics dd { margin: 0; font: 400 28px/1.1 var(--f-mono); }
+.pult-demo-screen .good { color: var(--ui-good); }
+.pult-demo-screen .warn { color: var(--ui-warn); }
+.pult-demo-screen .hot { color: var(--ui-hot); }
+.pult-demo-screen .info { color: var(--ui-info); }
+.pult-demo-table { width: 100%; border-collapse: collapse; table-layout: auto; font-size: 15px; }
+.pult-demo-table th, .pult-demo-table td { padding: 8px 14px; border-top: 1px solid var(--ui-line); text-align: left; }
+.pult-demo-table thead th { background: #1e273b; color: var(--ui-dim); font-weight: 500; }
+.pult-demo-table tbody th { font-weight: 500; }
+#ui-detect .pult-demo-table :is(th,td) { padding-block: 11px; }
+#ui-alerts .pult-demo-table :is(th,td) { padding-block: 14px; }
+.pult-demo-table tbody tr:nth-child(even) { background: #192235; }
+.pult-demo-table caption { caption-side: top; }
+.pult-demo-table .mono { font-family: var(--f-mono); }
+.pult-demo-level { display: inline-block; padding: 3px 7px; border: 1px solid currentColor; border-radius: 4px; font-size: 13px; }
+.pult-demo-flow { padding: 10px 15px; display: flex; align-items: center; gap: 15px; color: var(--ui-dim); }
+.pult-demo-flow b { color: var(--ui-copy); }
+.pult-demo-flow span { color: var(--ui-hot); }
+.pult-demo-board { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pult-demo-board .pult-demo-table th, .pult-demo-board .pult-demo-table td { padding: 6px 12px; font-size: 13px; }
+.pult-demo-map, .pult-demo-chart { position: relative; height: 152px; margin: 0 13px 12px; overflow: hidden; border-radius: 5px; }
+.pult-demo-screen .pult-demo-map {
+  width: calc(100% - 26px); border-radius: 5px; object-fit: contain; background: #101625;
+}
+.pult-demo-chart { padding: 2px 0 0; }
+.pult-demo-plot {
+  position: relative; height: 119px; margin-left: 45px; border-bottom: 1px solid #546079;
+  background: repeating-linear-gradient(to top, transparent 0 28px, #2b364c 29px 30px);
+}
+.pult-demo-plot::before, .pult-demo-plot::after { position: absolute; content: ""; inset: 0; }
+.pult-demo-plot::before {
+  background: rgba(255,111,118,.13);
+  clip-path: polygon(0 60%,8% 53%,16% 57%,25% 35%,34% 50%,43% 48%,51% 65%,60% 51%,68% 53%,76% 34%,84% 38%,91% 28%,100% 33%,100% 100%,0 100%);
+}
+.pult-demo-plot::after {
+  background: #ff8389;
+  clip-path: polygon(0 58%,8% 51%,16% 55%,25% 33%,34% 48%,43% 46%,51% 63%,60% 49%,68% 51%,76% 32%,84% 36%,91% 26%,100% 31%,100% 35%,91% 30%,84% 40%,76% 36%,68% 55%,60% 53%,51% 67%,43% 50%,34% 52%,25% 37%,16% 59%,8% 55%,0 62%);
+}
+.pult-demo-axis { display: flex; justify-content: space-between; color: var(--ui-dim); font: 400 12px var(--f-mono); }
+.pult-demo-axis-y { position: absolute; top: 0; bottom: 30px; flex-direction: column; }
+.pult-demo-axis-x { margin: 6px 0 0 45px; }
 </style>
 </head>
 <body>
@@ -797,6 +878,38 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
 <section class="slide stmt g-r" id="statement" data-title="Что такое Пульт, коротко">
   <h2 class="stmt-t rv"><span class="ln">Пульт – продолжение истории</span><span class="ln hl">Zabbix в&nbsp;России</span></h2>
   </section>
+
+<section class="slide g-tl" id="support" data-title="Признание и сопровождение">
+  <div class="top"><div class="eyebrow"><span class="n">03</span>Признание и&nbsp;сопровождение</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
+  <h2 class="h2 rv" style="max-width:none">Рынок выбирает Пульт, вендор остаётся рядом</h2>
+  <div class="recognition">
+    <ul class="aw rv" style="--d:60ms">
+      <li><b>Топ‑1</b><span>российских альтернатив Zabbix<br>CNewsMarket, 2026</span></li>
+      <li><b>Решение года</b><span>Digital Leaders, 2026</span></li>
+      <li><b>Топ‑2</b><span>по&nbsp;внедрениям в&nbsp;инфраструктурном мониторинге<br>ТеДо, 2025</span></li>
+    </ul>
+    <div class="cl-wall rv" style="--d:120ms">
+      <h3 class="cl-k">Нам доверяют</h3>
+      <div class="cl-logos">
+        <span><img src="assets/logos/sheremetyevo.webp" alt="Аэропорт Шереметьево"></span>
+        <span><img class="brand-mark" src="assets/logos/t2.svg" alt="Т2"></span>
+        <span><img src="assets/logos/gazpromneft.webp" alt="Газпром нефть" style="max-height:70px"></span>
+        <span><img class="brand-mark" src="assets/logos/hsbc.svg" alt="HSBC"></span>
+        <span><img src="assets/logos/commerzbank.svg" alt="Коммерцбанк (Евразия)" style="max-height:34px"></span>
+        <span><img class="brand-mark brand-matte" src="assets/logos/sakhalin-energy.webp" alt="Сахалинская Энергия"></span>
+        <span><img src="assets/logos/mosinzhproekt.svg" alt="Мосинжпроект" style="max-height:50px"></span>
+        <span><img src="assets/logos/capital-group.webp" alt="Capital Group"></span>
+        <span class="lt"><img src="assets/logos/ixcellerate.webp" alt="">IXcellerate</span>
+        <span class="wm">Газпромтранс</span>
+        <span class="wm">Арктикгаз</span>
+        <span class="lt"><img src="assets/logos/krasnodar-coat.svg" alt="">ЦИТ Краснодарского края</span>
+        <span class="wm">АвтоАльянс</span>
+        <span class="more">и&nbsp;ещё 40+</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span></span><span class="pg"></span></div>
+</section>
 
 <section class="slide g-blue" id="what" data-title="Что умеет Пульт">
   <div class="top"><div class="eyebrow"><span class="n">01</span>Что такое Пульт</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
@@ -849,6 +962,242 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
     <div class="sch-n out dr" style="left:1240px;top:435px;height:120px"><b>Резервный контур</b><span>DR-площадка на&nbsp;случай аварии в&nbsp;основном ЦОД</span></div>
   </div>
   <p class="sch-leg rv" style="--d:140ms"><span>Ядро Zabbix 7.x · установка пакетами или&nbsp;в&nbsp;Docker</span></p>
+  <div class="foot"><span></span><span class="pg"></span></div>
+</section>
+
+<section class="slide g-blue pult-demo" id="ui-collect" data-title="Сбор данных">
+  <div class="top"><div class="eyebrow"><span class="n">01</span>Что такое Пульт · Сбор данных</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
+  <div class="pult-demo-layout">
+    <div class="pult-demo-copy rv">
+      <h2 class="h2">Сбор данных<br>из разных<br>источников</h2>
+      <p class="lead">От сетевого оборудования до приложений и собственных метрик.</p>
+      <ul class="pult-demo-points">
+        <li>Агентский и безагентский мониторинг</li>
+        <li>Поддержка разных технологий сбора</li>
+        <li>Расширение сбора плагинами и скриптами</li>
+        <li>Готовые шаблоны для российского и зарубежного оборудования</li>
+      </ul>
+    </div>
+    <figure class="tablet rv" style="--d:90ms" aria-label="Демонстрационный экран «Сбор данных»">
+      <div class="pult-demo-screen">
+        <div class="pult-demo-bar"><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт"><span class="demo-path">Сбор данных</span><span class="demo-label">Демонстрационные данные</span></div>
+        <div class="pult-demo-body">
+          <h3>Доступность узлов</h3>
+          <div class="pult-demo-stats">
+            <div class="pult-demo-panel">
+              <h4>Агентский мониторинг</h4>
+              <dl class="pult-demo-metrics" style="--columns:4">
+                <div><dt>Доступно</dt><dd class="good">5612</dd></div>
+                <div><dt>Недоступно</dt><dd class="warn">17</dd></div>
+                <div><dt>Нет данных</dt><dd>13</dd></div>
+                <div><dt>Всего</dt><dd>5642</dd></div>
+              </dl>
+            </div>
+            <div class="pult-demo-panel">
+              <h4>Безагентский мониторинг</h4>
+              <dl class="pult-demo-metrics" style="--columns:4">
+                <div><dt>Доступно</dt><dd class="good">8611</dd></div>
+                <div><dt>Недоступно</dt><dd class="warn">200</dd></div>
+                <div><dt>Нет данных</dt><dd>37</dd></div>
+                <div><dt>Всего</dt><dd>8848</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="pult-demo-panel">
+            <table class="pult-demo-table">
+              <caption>Сравнение показателей узлов</caption>
+              <thead>
+                <tr><th scope="col">Показатель</th><th scope="col">Linux Server 1</th><th scope="col">Linux Server 2</th><th scope="col">Linux Server 3</th><th scope="col">Linux Server 4</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">ICMP</th><td><span class="good">Доступен</span></td><td><span class="good">Доступен</span></td><td><span class="good">Доступен</span></td><td><span class="good">Доступен</span></td></tr>
+                <tr><th scope="row">Агент Пульта</th><td>Активен</td><td>Активен</td><td>Активен</td><td>Активен</td></tr>
+                <tr><th scope="row">Количество vCPU</th><td>4</td><td>16</td><td>16</td><td>32</td></tr>
+                <tr><th scope="row">Загрузка CPU</th><td>10%</td><td>14%</td><td>25%</td><td>3%</td></tr>
+                <tr><th scope="row">Загрузка памяти</th><td>11%</td><td>80%</td><td>19%</td><td>2%</td></tr>
+                <tr><th scope="row">Объём памяти</th><td>4 ГБ</td><td>8 ГБ</td><td>8 ГБ</td><td>64 ГБ</td></tr>
+                <tr><th scope="row">Активные сеансы</th><td>3</td><td>1</td><td>5</td><td>0</td></tr>
+                <tr><th scope="row">Время работы</th><td>30 дней</td><td>35 дней</td><td>3 дня</td><td>28 дней</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+  <div class="foot"><span></span><span class="pg"></span></div>
+</section>
+
+<section class="slide g-blue pult-demo" id="ui-detect" data-title="Обнаружение проблем">
+  <div class="top"><div class="eyebrow"><span class="n">01</span>Что такое Пульт · Обнаружение проблем</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
+  <div class="pult-demo-layout">
+    <div class="pult-demo-copy rv">
+      <h2 class="h2">Обнаружение<br>проблем</h2>
+      <p class="lead">Связанные события группируются, чтобы команда быстрее находила причину сбоя.</p>
+      <ul class="pult-demo-points">
+        <li>Гибкие правила мониторинга</li>
+        <li>Прогноз инцидентов и выявление аномалий</li>
+        <li>Корреляция событий и снижение шума</li>
+        <li>Обогащение и нормализация событий</li>
+      </ul>
+    </div>
+    <figure class="tablet rv" style="--d:90ms" aria-label="Демонстрационный экран «Обнаружение проблем»">
+      <div class="pult-demo-screen">
+        <div class="pult-demo-bar"><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт"><span class="demo-path">Обнаружение проблем</span><span class="demo-label">Демонстрационные данные</span></div>
+        <div class="pult-demo-body">
+          <h3>Мониторинг проблем</h3>
+          <div class="pult-demo-panel">
+            <h4>По уровню важности</h4>
+            <dl class="pult-demo-metrics" style="--columns:5">
+              <div><dt>Критические</dt><dd class="hot">1</dd></div>
+              <div><dt>Высокие</dt><dd class="hot">5</dd></div>
+              <div><dt>Средние</dt><dd class="warn">8</dd></div>
+              <div><dt>Предупреждения</dt><dd class="warn">6</dd></div>
+              <div><dt>Информация</dt><dd class="info">3</dd></div>
+            </dl>
+          </div>
+          <div class="pult-demo-panel">
+            <table class="pult-demo-table">
+              <caption>Текущие проблемы</caption>
+              <thead>
+                <tr><th scope="col">Время</th><th scope="col">Узел</th><th scope="col">Проблема</th><th scope="col">Важность</th><th scope="col">Состояние</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">10:42</th><td>Linux Server</td><td>Агент не отвечает</td><td><span class="pult-demo-level hot">Высокая</span></td><td>Открыта</td></tr>
+                <tr><th scope="row">10:38</th><td>Network Device</td><td>Потеря пакетов</td><td><span class="pult-demo-level warn">Средняя</span></td><td>Открыта</td></tr>
+                <tr><th scope="row">10:31</th><td>Router</td><td>Нарушена связность</td><td><span class="pult-demo-level hot">Критическая</span></td><td>Открыта</td></tr>
+                <tr><th scope="row">10:27</th><td>Storage</td><td>Мало места на диске</td><td><span class="pult-demo-level warn">Предупреждение</span></td><td>Подтверждена</td></tr>
+                <tr><th scope="row">10:15</th><td>PostgreSQL</td><td>Заполнен пул соединений</td><td><span class="pult-demo-level warn">Средняя</span></td><td>Открыта</td></tr>
+                <tr><th scope="row">09:58</th><td>Virtual Machine</td><td>Перезапуск службы</td><td><span class="pult-demo-level info">Информация</span></td><td>Закрыта</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+  <div class="foot"><span></span><span class="pg"></span></div>
+</section>
+
+<section class="slide g-blue pult-demo" id="ui-alerts" data-title="Оповещения">
+  <div class="top"><div class="eyebrow"><span class="n">01</span>Что такое Пульт · Оповещения</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
+  <div class="pult-demo-layout">
+    <div class="pult-demo-copy rv">
+      <h2 class="h2">Оповещения<br>и эскалация</h2>
+      <p class="lead">Критические уведомления приходят туда, где их увидит дежурная команда.</p>
+      <ul class="pult-demo-points">
+        <li>Несколько каналов доставки</li>
+        <li>Сценарии эскалации проблем</li>
+        <li>Интеграции с ITSM и мессенджерами через вебхуки</li>
+        <li>Автоматическое устранение типовых проблем</li>
+      </ul>
+    </div>
+    <figure class="tablet rv" style="--d:90ms" aria-label="Демонстрационный экран «Оповещения»">
+      <div class="pult-demo-screen">
+        <div class="pult-demo-bar"><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт"><span class="demo-path">Оповещения</span><span class="demo-label">Демонстрационные данные</span></div>
+        <div class="pult-demo-body">
+          <h3>Способы оповещений</h3>
+          <div class="pult-demo-panel">
+            <table class="pult-demo-table">
+              <caption>Каналы доставки</caption>
+              <thead>
+                <tr><th scope="col">Канал</th><th scope="col">Тип</th><th scope="col">Статус</th><th scope="col">Назначение</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Discord</th><td>Вебхук</td><td><span class="good">Включён</span></td><td>Уведомления в командный канал</td></tr>
+                <tr><th scope="row">Email</th><td>Почта</td><td><span class="good">Включён</span></td><td>Оповещения дежурным</td></tr>
+                <tr><th scope="row">Email (HTML)</th><td>Почта</td><td><span class="good">Включён</span></td><td>Оповещения с шаблоном</td></tr>
+                <tr><th scope="row">Jira</th><td>Вебхук</td><td><span class="good">Включён</span></td><td>Регистрация инцидента в ITSM</td></tr>
+                <tr><th scope="row">MS Teams</th><td>Вебхук</td><td><span class="warn">Отключён</span></td><td>Сообщения в канал команды</td></tr>
+                <tr><th scope="row">SMS</th><td>SMS</td><td><span class="good">Включён</span></td><td>Резервный канал доставки</td></tr>
+                <tr><th scope="row">Telegram</th><td>Вебхук</td><td><span class="good">Включён</span></td><td>Оповещения дежурной смене</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pult-demo-panel pult-demo-flow"><b>Эскалация</b><span>→</span> Дежурная смена <span>→</span> Резервный канал <span>→</span> Регистрация в ITSM
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+  <div class="foot"><span></span><span class="pg"></span></div>
+</section>
+
+<section class="slide g-blue pult-demo" id="ui-dashboard" data-title="Визуализация">
+  <div class="top"><div class="eyebrow"><span class="n">01</span>Что такое Пульт · Визуализация</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
+  <div class="pult-demo-layout">
+    <div class="pult-demo-copy rv">
+      <h2 class="h2">Визуализация<br>на дашбордах</h2>
+      <p class="lead">Дашборды помогают увидеть состояние сервисов и перейти к деталям проблемы.</p>
+      <ul class="pult-demo-points">
+        <li>Карты, графики, таблицы и индикаторы</li>
+        <li>Настраиваемые виджеты под задачи команды</li>
+        <li>Контекстные переходы к деталям</li>
+        <li>Гибкое разграничение прав доступа</li>
+      </ul>
+    </div>
+    <figure class="tablet rv" style="--d:90ms" aria-label="Демонстрационный экран «Визуализация»">
+      <div class="pult-demo-screen">
+        <div class="pult-demo-bar"><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт"><span class="demo-path">Визуализация</span><span class="demo-label">Демонстрационные данные</span></div>
+        <div class="pult-demo-body">
+          <h3>Интерактивная витрина данных</h3>
+          <div class="pult-demo-panel">
+            <h4>Проблемы по уровню важности</h4>
+            <dl class="pult-demo-metrics" style="--columns:5">
+              <div><dt>Критические</dt><dd class="hot">0</dd></div>
+              <div><dt>Высокие</dt><dd class="hot">1</dd></div>
+              <div><dt>Средние</dt><dd class="warn">6</dd></div>
+              <div><dt>Предупреждения</dt><dd class="warn">10</dd></div>
+              <div><dt>Информация</dt><dd class="info">2</dd></div>
+            </dl>
+          </div>
+          <div class="pult-demo-board">
+            <div class="pult-demo-panel">
+              <h4>Карта узлов · Москва</h4>
+              <img class="pult-demo-map" src="assets/screens/nodes-map-moscow.png" alt="Исходная карта Москвы и окрестностей с двумя маркерами мониторинга">
+            </div>
+            <div class="pult-demo-panel">
+              <h4>Доступная память · Linux Server</h4>
+              <div class="pult-demo-chart" role="img" aria-label="Демонстрационный график доступной памяти с 08:00 по 12:00">
+                <div class="pult-demo-axis pult-demo-axis-y"><span>100%</span><span>75%</span><span>50%</span><span>25%</span><span>0%</span>
+                </div>
+                <div class="pult-demo-plot">
+                </div>
+                <div class="pult-demo-axis pult-demo-axis-x"><span>08:00</span><span>09:00</span><span>10:00</span><span>11:00</span><span>12:00</span>
+                </div>
+              </div>
+            </div>
+            <div class="pult-demo-panel">
+              <table class="pult-demo-table">
+                <caption>Состояние серверов</caption>
+                <thead>
+                  <tr><th scope="col">Узел</th><th scope="col">ICMP</th><th scope="col">CPU</th><th scope="col">RAM</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Linux Server 1</th><td><span class="good">В сети</span></td><td>10%</td><td>11%</td></tr>
+                  <tr><th scope="row">Linux Server 2</th><td><span class="good">В сети</span></td><td>14%</td><td><span class="warn">80%</span></td></tr>
+                  <tr><th scope="row">Linux Server 3</th><td><span class="good">В сети</span></td><td>25%</td><td>19%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pult-demo-panel">
+              <table class="pult-demo-table">
+                <caption>Отчёт SLA</caption>
+                <thead>
+                  <tr><th scope="col">Сервис</th><th scope="col">SLA</th><th scope="col">Доступность</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Приложения</th><td>99,90%</td><td><span class="good">99,98%</span></td></tr>
+                  <tr><th scope="row">Сеть ЦОД</th><td>99,95%</td><td><span class="good">99,99%</span></td></tr>
+                  <tr><th scope="row">Базы данных</th><td>99,90%</td><td><span class="good">99,97%</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
   <div class="foot"><span></span><span class="pg"></span></div>
 </section>
 
@@ -1094,38 +1443,6 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
   <div class="foot"><span></span><span class="pg"></span></div>
 </section>
 
-<section class="slide g-tl" id="support" data-title="Признание и сопровождение">
-  <div class="top"><div class="eyebrow"><span class="n">03</span>Признание и&nbsp;сопровождение</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
-  <h2 class="h2 rv" style="max-width:none">Рынок выбирает Пульт, вендор остаётся рядом</h2>
-  <div class="recognition">
-    <ul class="aw rv" style="--d:60ms">
-      <li><b>Топ‑1</b><span>российских альтернатив Zabbix<br>CNewsMarket, 2026</span></li>
-      <li><b>Решение года</b><span>Digital Leaders, 2026</span></li>
-      <li><b>Топ‑2</b><span>по&nbsp;внедрениям в&nbsp;инфраструктурном мониторинге<br>ТеДо, 2025</span></li>
-    </ul>
-    <div class="cl-wall rv" style="--d:120ms">
-      <h3 class="cl-k">Нам доверяют</h3>
-      <div class="cl-logos">
-        <span><img src="assets/logos/sheremetyevo.webp" alt="Аэропорт Шереметьево"></span>
-        <span><img class="brand-mark" src="assets/logos/t2.svg" alt="Т2"></span>
-        <span><img src="assets/logos/gazpromneft.webp" alt="Газпром нефть" style="max-height:70px"></span>
-        <span><img class="brand-mark" src="assets/logos/hsbc.svg" alt="HSBC"></span>
-        <span><img src="assets/logos/commerzbank.svg" alt="Коммерцбанк (Евразия)" style="max-height:34px"></span>
-        <span><img class="brand-mark brand-matte" src="assets/logos/sakhalin-energy.webp" alt="Сахалинская Энергия"></span>
-        <span><img src="assets/logos/mosinzhproekt.svg" alt="Мосинжпроект" style="max-height:50px"></span>
-        <span><img src="assets/logos/capital-group.webp" alt="Capital Group"></span>
-        <span class="lt"><img src="assets/logos/ixcellerate.webp" alt="">IXcellerate</span>
-        <span class="wm">Газпромтранс</span>
-        <span class="wm">Арктикгаз</span>
-        <span class="lt"><img src="assets/logos/krasnodar-coat.svg" alt="">ЦИТ Краснодарского края</span>
-        <span class="wm">АвтоАльянс</span>
-        <span class="more">и&nbsp;ещё 40+</span>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span></span><span class="pg"></span></div>
-</section>
-
 <section class="slide g-blue" id="roadmap" data-title="Дорожная карта">
   <div class="top"><div class="eyebrow"><span class="n">03</span>Дорожная карта</div><img src="assets/pult-horizontal-on-dark.svg" alt="Пульт" class="logo"></div>
   <h2 class="h2 rv" style="max-width:none">Новая версия каждые полгода</h2>
@@ -1184,7 +1501,7 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
   <button id="next" aria-label="Следующий слайд">→</button>
   <button id="fs" aria-label="Во весь экран" title="Клавиша F">⤢</button>
   <button id="hbtn" aria-label="Подсказка по клавишам">?</button>
-  <a class="dl" id="dl" aria-label="Скачать PDF" href="%D0%9F%D1%83%D0%BB%D1%8C%D1%82%20-%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20v2.pdf" download="Пульт - презентация v2.pdf"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg><span><span class="dl-w">Скачать </span>PDF</span></a>
+  <a class="dl" id="dl" aria-label="Скачать PDF" href="%D0%9F%D1%83%D0%BB%D1%8C%D1%82%20-%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20v2.pdf?v=ae83f1f8acab" download="Пульт - презентация v2.pdf"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg><span><span class="dl-w">Скачать </span>PDF</span></a>
 </div>
 <div id="rot" role="status">Поверните телефон, чтобы слайды стали крупнее, или&nbsp;скачайте PDF</div>
 <div id="help"><b>← →</b> листать<br><b>F</b> полный экран<br><b>Home / End</b> в начало / в конец<br><b>?</b> эта подсказка</div>
@@ -1261,7 +1578,7 @@ html.js .slide:not(.active) .tl-line i { width: 0; }
     }).catch(function () { location.href = a.href; }).then(function () { delete a.dataset.busy; a.removeAttribute('aria-busy'); });
   });
   document.getElementById('hbtn').onclick = function () { document.getElementById('help').classList.toggle('show'); };
-  var LIVE = 'a, button, input';
+  var LIVE = 'a, button, input, .pult-demo-screen';
   deck.addEventListener('click', function (e) {
     var g = e.target.closest('[data-go]');
     if (g) { e.preventDefault(); go(g.getAttribute('data-go')); return; }
